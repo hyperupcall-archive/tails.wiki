@@ -10,11 +10,11 @@ client. actively being worked on
 
 client. not being worked on right now.
 
-## editor
+## paws
 
 local to developer machine. purpose: to edit files (create scaffolding etc.). operator might ask editor for information related to the programming projects as well
 
-## operator
+## coordinator
 
 main server. all clients interact with operator via grpc. meant to be flexible, as it can be remote or on developers machine.
 
