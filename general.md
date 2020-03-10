@@ -1,7 +1,3 @@
- # general
-
-general documentation
-
 ## cli
 
 client. actively being worked on
